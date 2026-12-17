@@ -1,4 +1,4 @@
-# Repositório dos realatórios do chamados do laboratório "WePurple"
+# Repositório dos relatórios do chamados do laboratório "WePurple"
 Contém 10 chamados solucionados com:
 - Objetivo;
 - Validação Simulada;
